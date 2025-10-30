@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\epicp\\source\\repos\\pr5.4\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2B9EA406-07A0-4CB3-B8B6-39FA47B24EB4}|pr5.4\\pr5.4.vcxproj|C:\\Users\\epicp\\source\\repos\\pr5.4\\pr5.4\\pr5.4.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{2B9EA406-07A0-4CB3-B8B6-39FA47B24EB4}|pr5.4\\pr5.4.vcxproj|solutionrelative:pr5.4\\pr5.4.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F304D0A9-5345-8AD6-D086-3882A999476D}|UnitTest5.4\\UnitTest5.4.vcxproj|C:\\Users\\epicp\\source\\repos\\pr5.4\\UnitTest5.4\\UnitTest5.4.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{F304D0A9-5345-8AD6-D086-3882A999476D}|UnitTest5.4\\UnitTest5.4.vcxproj|solutionrelative:UnitTest5.4\\UnitTest5.4.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UnitTest5.4.cpp",
+              "DocumentMoniker": "C:\\Users\\epicp\\source\\repos\\pr5.4\\UnitTest5.4\\UnitTest5.4.cpp",
+              "RelativeDocumentMoniker": "UnitTest5.4\\UnitTest5.4.cpp",
+              "ToolTip": "C:\\Users\\epicp\\source\\repos\\pr5.4\\UnitTest5.4\\UnitTest5.4.cpp",
+              "RelativeToolTip": "UnitTest5.4\\UnitTest5.4.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-10-30T16:34:56.51Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "pr5.4.cpp",
+              "DocumentMoniker": "C:\\Users\\epicp\\source\\repos\\pr5.4\\pr5.4\\pr5.4.cpp",
+              "RelativeDocumentMoniker": "pr5.4\\pr5.4.cpp",
+              "ToolTip": "C:\\Users\\epicp\\source\\repos\\pr5.4\\pr5.4\\pr5.4.cpp",
+              "RelativeToolTip": "pr5.4\\pr5.4.cpp",
+              "ViewState": "AgIAACYAAAAAAAAAAAAAAE8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-10-29T18:39:41.761Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
